@@ -9,6 +9,9 @@
 
 This repo contains a action to run [pylint](https://pypi.org/project/pylint).
 
+> [!WARNING]
+> If `pylint` is not already installed on the runner, this action installs the latest release from PyPI (`pip install --upgrade pylint`) without a version pin or hash verification. To avoid this, install a pinned version of pylint in an earlier step of your workflow (for example `pip install pylint==<version>`), so the action uses it instead.
+
 ## Input
 
 ```yaml
