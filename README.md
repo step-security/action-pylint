@@ -99,6 +99,6 @@ which is useful for Docker container based actions.
 Supported linters:
 
 - [step-security/action-shellcheck](https://github.com/step-security/action-shellcheck)
-- [step-security/action-hadolint](https://github.com/step-security/action-hadolint)
+- [reviewdog/action-hadolint](https://github.com/reviewdog/action-hadolint)
 - [step-security/action-misspell](https://github.com/step-security/action-misspell)
 
