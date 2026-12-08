@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "dciborow/action-pylint",
+    "synced_tag": "0.1.1",
+    "synced_commit": "cf6c9bcd79e4aa70e2fbeaf6332d741eb1e0bff8",
+    "archived": false
+  }
+}
